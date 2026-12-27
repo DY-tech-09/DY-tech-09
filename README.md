@@ -1,4 +1,4 @@
-# Hi, I'm Adeoye Daniel 👋
+# Hi, I'm Adeoye Daniel (DY-tech) 👋
 Graphic designer, front-end web developer and project manager in Osogbo, Nigeria. 2+ years of experience.
 
 **Tools:** HTML, CSS, JavaScript
